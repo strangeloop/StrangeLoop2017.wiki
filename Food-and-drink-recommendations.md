@@ -6,6 +6,7 @@ Feel free to add your own suggestions!
 * [Bogart's Smokehouse](http://bogartssmokehouse.com) - 1627 S 9th St
 * [Salt+Smoke](http://saltandsmokestl.com/) - Delmar Loop
 * [Sugarfire](http://www.sugarfiresmokehouse.com/) - [605 Washington Ave, St. Louis](https://www.google.com/maps/place/605+Washington+Ave,+St.+Louis,+MO+63101/@38.6305868,-90.1915737,17z/data=!3m1!4b1!4m5!3m4!1s0x87d8b31f7256c757:0x3827bdf18d0cfb85!8m2!3d38.6305868!4d-90.189385)
+* [Q in the Lou](https://www.qinthelou.com/) Festival - Fri 4-8p, Sat 11a-8pm, Sun 11a-6p - Kiener Plaza, Broadway and Market
 
 ## Lunch/dinner
 
@@ -116,10 +117,6 @@ Feel/Aesthetic: Frou Frou Hip Part of town
 Feel/Aesthetic: The Hipster Neighborhood of STL
 
 * Atomic Cowboy 4140 Manchester Ave, St. Louis, MO 63110
-
-* Layla (American + Shawarma) 4317 Manchester Ave, St. Louis, MO 63110
-
-* Sauce on the Side (Calzones) 4261 Manchester Blvd, St. Louis, MO 63110
 
 * Everest Cafe (Nepalese Food) 4145 Manchester Ave, St. Louis, MO 63110
 
