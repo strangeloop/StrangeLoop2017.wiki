@@ -117,6 +117,10 @@ Feel/Aesthetic: The Hipster Neighborhood of STL
 
 * Atomic Cowboy 4140 Manchester Ave, St. Louis, MO 63110
 
+* Layla (American + Shawarma) 4317 Manchester Ave, St. Louis, MO 63110
+
+* Sauce on the Side (Calzones) 4261 Manchester Blvd, St. Louis, MO 63110
+
 * Everest Cafe (Nepalese Food) 4145 Manchester Ave, St. Louis, MO 63110
 
 * Sameem’s (Afghani Food) 4341 Manchester Ave, St. Louis, MO 63110
