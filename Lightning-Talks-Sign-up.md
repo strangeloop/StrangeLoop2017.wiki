@@ -4,10 +4,7 @@ This page should be used to propose lightning talks for Strange Loop 2017. This 
 
 ## Voting
 
-If you see a lightning talk proposal you like, please edit this page and add your name or social profile link in the voting column next to the proposal. Voters are limit to three votes each. One proposal, one vote.
+If you see a lightning talk proposal you like, please edit this page and add your name or social profile link in the voting space at the end of the proposal. Voters are limit to three votes each. One proposal, one vote.
 
-| Votes        | Title + Description           | Speaker  |
-| ------------- |-------------| -----|
-|        |  |  |
-|       |       |    |
-|  |       |     |
+ * **Title + Description** - by **speaker** - *&lt;voter&gt;, &lt;voter&gt;, &lt;voter&gt;*
+ * 
