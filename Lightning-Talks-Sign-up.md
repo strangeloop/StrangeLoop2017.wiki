@@ -12,3 +12,4 @@ Please submit your talk by Wed, Sept 20th at 5 pm US Central time!
  * **Home Automation without the cloud** by [**@balloob**](https://github.com/balloob) - **Short introduction to [Home Assistant](https://home-assistant.io), one of the biggest open source home automation frameworks.**
 * **Strategy Factories** by [**@melanchroes**](https://twitter.com/melanchroes) - **A simple composite design pattern for maximum flexibility in picking the _right_ algorithm**
 * **The Voldemort Effect** by [**@litonico_**](https://twitter.com/litonico_) - **A lighthearted, very short talk about why Voldemort didn't win and what that means for how we think about ideas in tech**
+* **Why Not Haskell?** by [**@cercerilla**](https://twitter.com/cercerilla) - **A look at why Haskell is great, but hasn't gotten wider adoption in industry, plus a summary of lessons I've learned trying to teach and foster the St. Louis Haskell community**
