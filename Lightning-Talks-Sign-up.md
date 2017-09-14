@@ -4,13 +4,13 @@ This page should be used to propose lightning talks for Strange Loop 2017. This 
 
 Please submit your talk by Wed, Sept 20th at 5 pm US Central time! 
 
- * **Title** by **speaker** - **Description (short)**
- * **TypeScript 101** by [**@fvcproductions**](https://github.com/fvcproductions) - **A short introduction to TypeScript and the benefits it provides to large-scale projects**
-* **GraphQL in Practice** by [**@nickvanw**](https://github.com/nickvanw) - **An introduction to GraphQL and how it benefits GitHub internally and externally**
-* **Continuously Delivering Safe Elm/Electron Apps** by [**@dillonkearns**](https://github.com/dillonkearns) - **The story of creating a Continuous Delivery pipeline for [Mobster](https://github.com/dillonkearns/mobster) and building [tools for safe interop with Elm, Electron and TypeScript](https://github.com/dillonkearns/elm-electron) to support it.**
- * **Writing WebVR with Clojurescript** by [**Andres Cuervo**](https://twitter.com/acwervo) - **A brisk walk through all the things I've had to do to be able to write web-based virtual reality experiences in Clojurescript**
- * **Home Automation without the cloud** by [**@balloob**](https://github.com/balloob) - **Short introduction to [Home Assistant](https://home-assistant.io), one of the biggest open source home automation frameworks.**
-* **Strategy Factories** by [**@melanchroes**](https://twitter.com/melanchroes) - **A simple composite design pattern for maximum flexibility in picking the _right_ algorithm given multiple options**
-* **The Voldemort Effect** by [**@litonico_**](https://twitter.com/litonico_) - **A lighthearted, very short talk about why Voldemort didn't win and what that means for how we think about ideas in tech**
-* **Why Not Haskell?** by [**@cercerilla**](https://twitter.com/cercerilla) - **A look at why Haskell is great, but hasn't gotten wider adoption in industry, plus a summary of lessons I've learned trying to teach and foster the St. Louis Haskell community**
-* **Generating Music Functionally with Alda** by [**@dave_yarwood**](https://twitter.com/dave_yarwood) - **A lightning-fast introduction to the music programming language [Alda](https://github.com/alda-lang/alda), leading into a demo of how to use inline Clojure code to generate random bongo patterns in an Alda score.**
+ * **Title** by **speaker** - Description (short)
+ * **TypeScript 101** by [**@fvcproductions**](https://github.com/fvcproductions) - A short introduction to TypeScript and the benefits it provides to large-scale projects
+* **GraphQL in Practice** by [**@nickvanw**](https://github.com/nickvanw) - An introduction to GraphQL and how it benefits GitHub internally and externally
+* **Continuously Delivering Safe Elm/Electron Apps** by [**@dillonkearns**](https://github.com/dillonkearns) - The story of creating a Continuous Delivery pipeline for [Mobster](https://github.com/dillonkearns/mobster) and building [tools for safe interop with Elm, Electron and TypeScript](https://github.com/dillonkearns/elm-electron) to support it.
+ * **Writing WebVR with Clojurescript** by [**Andres Cuervo**](https://twitter.com/acwervo) - A brisk walk through all the things I've had to do to be able to write web-based virtual reality experiences in Clojurescript
+ * **Home Automation without the cloud** by [**@balloob**](https://github.com/balloob) - Short introduction to [Home Assistant](https://home-assistant.io), one of the biggest open source home automation frameworks.
+* **Strategy Factories** by [**@melanchroes**](https://twitter.com/melanchroes) - A simple composite design pattern for maximum flexibility in picking the _right_ algorithm given multiple options
+* **The Voldemort Effect** by [**@litonico_**](https://twitter.com/litonico_) - A lighthearted, very short talk about why Voldemort didn't win and what that means for how we think about ideas in tech
+* **Why Not Haskell?** by [**@cercerilla**](https://twitter.com/cercerilla) - A look at why Haskell is great, but hasn't gotten wider adoption in industry, plus a summary of lessons I've learned trying to teach and foster the St. Louis Haskell community
+* **Generating Music Functionally with Alda** by [**@dave_yarwood**](https://twitter.com/dave_yarwood) - A lightning-fast introduction to the music programming language [Alda](https://github.com/alda-lang/alda), leading into a demo of how to use inline Clojure code to generate random bongo patterns in an Alda score.
