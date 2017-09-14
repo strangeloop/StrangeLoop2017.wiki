@@ -6,3 +6,4 @@ Please submit your talk by Wed, Sept 20th at 5 pm US Central time!
 
  * **Title** by **speaker** - **Description (short)**
  * **TypeScript 101** by [**@fvcproductions**](https://github.com/fvcproductions) - **A short introduction to TypeScript and the benefits it provides to large-scale projects**
+* **GraphQL in Practice** by [**@nickvanw**](https://github.com/nickvanw) - **An introduction to GraphQL and how it benefits GitHub internally and externally**
