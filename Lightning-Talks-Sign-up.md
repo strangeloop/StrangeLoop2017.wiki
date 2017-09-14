@@ -5,4 +5,4 @@ This page should be used to propose lightning talks for Strange Loop 2017. This 
 Please submit your talk by Wed, Sept 20th at 5 pm US Central time! 
 
  * **Title** by **speaker** - **Description (short)**
- * 
+ * **TypeScript 101** by [**@fvcproductions**](https://github.com/fvcproductions) - **A short introduction to TypeScript and the benefits it provides to large-scale projects**
