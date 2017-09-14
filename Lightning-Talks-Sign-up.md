@@ -16,3 +16,4 @@ Please submit your talk by Wed, Sept 20th at 5 pm US Central time!
 * **Generating Music Functionally with Alda** by [**@dave_yarwood**](https://twitter.com/dave_yarwood) - A lightning-fast introduction to the music programming language [Alda](https://github.com/alda-lang/alda), leading into a demo of how to use inline Clojure code to generate random bongo patterns in an Alda score.
 * **striking out on your own** by [**@wyc**](https://github.com/wyc) - how to get clients and sling code for them without falling flat on your face.
 * **Building an Elm-Elixir Course Notes App** by [**@jxxcarlson**] (https://github.com/jxxcarlson) - How make Elm talk to Phoenix, Asciidoctor.js, and MathJax.js to create complex, sometimes technical documents while increasing author and reader happiness.
+* **Let's build a SQL REPL in 5 minutes** by [**@amjithr**](https://twitter.com/amjithr) - Build a REPL with auto-completion and syntax highlighting in 10 lines of Python.
