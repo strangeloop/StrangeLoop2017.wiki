@@ -11,3 +11,4 @@ Please submit your talk by Wed, Sept 20th at 5 pm US Central time!
  * **Writing WebVR with Clojurescript** by [**Andres Cuervo**](https://twitter.com/acwervo) - **A brisk walk through all the things I've had to do to be able to write web-based virtual reality experiences in Clojurescript**
  * **Home Automation without the cloud** by [**@balloob**](https://github.com/balloob) - **Short introduction to [Home Assistant](https://home-assistant.io), one of the biggest open source home automation frameworks.**
 * **Strategy Factories** by [**@melanchroes**](https://twitter.com/melanchroes) - **A simple composite design pattern for maximum flexibility**
+* **The Voldemort Effect** by [**@litonico_**](https://twitter.com/litonico_) - **A lighthearted, very short talk about why Voldemort didn't win and what that means for how we think about ideas in tech**
