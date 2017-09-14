@@ -14,4 +14,4 @@ Please submit your talk by Wed, Sept 20th at 5 pm US Central time!
 * **The Voldemort Effect** by [**@litonico_**](https://twitter.com/litonico_) - A lighthearted, very short talk about why Voldemort didn't win and what that means for how we think about ideas in tech
 * **Why Not Haskell?** by [**@cercerilla**](https://twitter.com/cercerilla) - A look at why Haskell is great, but hasn't gotten wider adoption in industry, plus a summary of lessons I've learned trying to teach and foster the St. Louis Haskell community
 * **Generating Music Functionally with Alda** by [**@dave_yarwood**](https://twitter.com/dave_yarwood) - A lightning-fast introduction to the music programming language [Alda](https://github.com/alda-lang/alda), leading into a demo of how to use inline Clojure code to generate random bongo patterns in an Alda score.
-* **Striking out on your own** by [**@wyc**](https://github.com/wyc) - How to get clients and sling code for them without falling flat on your face.
+* **striking out on your own** by [**@wyc**](https://github.com/wyc) - How to get clients and sling code for them without falling flat on your face.
