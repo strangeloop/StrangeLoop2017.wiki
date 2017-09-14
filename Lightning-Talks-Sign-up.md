@@ -7,3 +7,4 @@ Please submit your talk by Wed, Sept 20th at 5 pm US Central time!
  * **Title** by **speaker** - **Description (short)**
  * **TypeScript 101** by [**@fvcproductions**](https://github.com/fvcproductions) - **A short introduction to TypeScript and the benefits it provides to large-scale projects**
 * **GraphQL in Practice** by [**@nickvanw**](https://github.com/nickvanw) - **An introduction to GraphQL and how it benefits GitHub internally and externally**
+* **Continuously Delivering Safe Elm/Electron Apps** by [**@dillonkearns**](https://github.com/dillonkearns) - **The story of creating a Continuous Delivery pipeline for [Mobster](https://github.com/dillonkearns/mobster) and building [tools for safe interop with Elm, Electron and TypeScript](https://github.com/dillonkearns/elm-electron) to support it.**
