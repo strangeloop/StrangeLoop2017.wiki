@@ -20,3 +20,4 @@ Please submit your talk by Wed, Sept 20th at 5 pm US Central time!
 * **Talker, an Open Source Communication Device for Kids with Autism** by [**@amendment19**](https://github.com/amendment19) - Building a bespoke augmentative and alternative communication (AAC) device with Raspberry Pi and Django.
 * **Programming Shibboleths** by [**@thursdayb**](https://twitter.com/thursdayb) — A quick discussions on shibboleths (including jokes, social cues, and memes) in programming culture.
 * **Software Development Canaries** by [**@blinkymach12**](https://twitter.com/blinkymach12) - Quickly diagnose and repair scary software development practices by applying a "canary in the coal mine" philosophy.
+* **When Your Hobby Reminds You Too Much Of Your Work** by [**@woodwardjd**](https://twitter.com/woodwardjd) - A brief story about aggressive schedules, unanticipated roadblocks, workarounds, failure and triumph in personal automobile repair.
