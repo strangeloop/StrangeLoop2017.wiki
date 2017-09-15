@@ -22,4 +22,4 @@ Please submit your talk by Wed, Sept 20th at 5 pm US Central time!
 * **Software Development Canaries** by [**@blinkymach12**](https://twitter.com/blinkymach12) - Quickly diagnose and repair scary software development practices by applying a "canary in the coal mine" philosophy.
 * **When Your Hobby Reminds You Too Much Of Your Work** by [**@woodwardjd**](https://twitter.com/woodwardjd) - A brief story about aggressive schedules, unanticipated roadblocks, workarounds, failure and triumph in personal automobile repair.
 * **Brainstorming with Introverts** by [**@deedeelavinder**](https://github.com/deedeelavinder) - Tips for soliciting input from **everyone** on your team. 
-* **elm.mk: GNU Make emigrates to the Elm state of Javascriptland** by [**@c11z**](https://github.com/c11z) - Elm project builds automation with GNU Make. Old school solution to a much-solved problem.
+* **elm.mk: GNU Make emigrates to the Elm province of Javascriptland** by [**@c11z**](https://github.com/c11z) - Elm project builds automation with GNU Make. Old school solution to a much-solved problem.
