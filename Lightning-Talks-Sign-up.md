@@ -24,3 +24,4 @@ Please submit your talk by Wed, Sept 20th at 5 pm US Central time!
 * **Brainstorming with Introverts** by [**@deedeelavinder**](https://github.com/deedeelavinder) - Tips for soliciting input from **everyone** on your team. 
 * **elm.mk: GNU Make emigrates to the Elm province of Javascriptland** by [**@c11z**](https://github.com/c11z) - Elm project builds automation with GNU Make; an old school solution to a much-solved problem.
 * **Practical Privacy Protection** by [**@eob**](https://twitter.com/eob) - Practical things you can do to protect the privacy of your user, because it's the right thing to do, and because upcoming EU laws do apply to you.
+* **Implementing Distributed Transactions with 1.5 RTT is a piece of cake** by [**@rystsov**](https://twitter.com/rystsov) - Let's apply recent advances in distributed systems to run transactions between, say, PostgreSQL and Redis just in 1.5 round trip time.
