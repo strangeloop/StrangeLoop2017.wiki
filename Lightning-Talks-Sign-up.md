@@ -25,4 +25,4 @@ Please submit your talk by Wed, Sept 20th at 5 pm US Central time!
 * **elm.mk: GNU Make emigrates to the Elm province of Javascriptland** by [**@c11z**](https://github.com/c11z) - Elm project builds automation with GNU Make; an old school solution to a much-solved problem.
 * **Practical Privacy Protection** by [**@eob**](https://twitter.com/eob) - Practical things you can do to protect the privacy of your user, because it's the right thing to do, and because upcoming EU laws do apply to you.
 * **Implementing Distributed Transactions running in 1.5 RTT is a Piece of Cake** by [**@rystsov**](https://twitter.com/rystsov) - Let's apply recent advances in distributed systems to run transactions between, say, PostgreSQL and Redis just in 1.5 round trip time.
-* **What's your story? On the importance of Storytelling** by [**Sebastian Loh**](https://github.com/fvcproductions) - I'll make a case for the importance to tell a good story if you want to build good software. 
+* **What's your story? On the importance of Storytelling** by [**Sebastian Loh**](sloh@square-root.com) - I'll make a case for the importance to tell a good story if you want to build good software. 
