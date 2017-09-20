@@ -15,6 +15,7 @@ Feel free to add your own suggestions!
 * [Southern](http://www.stlsouthern.com/) - Hot fried chicken, can be _very_ hot. Also there is probably a line. [3108 Olive](https://www.google.com/maps/place/Southern/@38.6350323,-90.2241588,15z/data=!4m2!3m1!1s0x0:0x988c0c0102dc8356?sa=X&ved=0ahUKEwj97L60uv3OAhVD6x4KHSfVCG4Q_BIIgQEwCg) Right next to Pappy's.
 * [Square One Brewery & Distillery](http://squareonebrewery.com) - 1727 Park Ave - good brew-pub type food, great beer/spirits
 * [Sauce on the Side](http://eatcalzones.com/beerwine.html) - 411 N. 8th St. - Calzones
+* [Lombardo's](http://www.lombardosrestaurants.com/trat-about-us.html) - 201 S. 20th St. (across the street from Union Station parking lot) - Italian, toasted ravioli
 
 ## Breakfast
 
@@ -172,3 +173,6 @@ Not fake hipster, real hipster…I’m talkin&#39; Barista-Tattoo- Artist-Musici
 * The Whiskey Room 2651 Cherokee St, St. Louis, MO 63118
 
 * Yaqui’s 2728 Cherokee St, St. Louis, MO 63118
+
+### The Hill
+Lots of small, authentic Italian restaurants
