@@ -145,6 +145,8 @@ Feel/Aesthetic: Hipsters with families, post grad millenials, ALL the ethnic foo
 
 * Lona’s Little Eats 2199 California Ave, St. Louis, MO 63104
 
+* The Vine Cafe and Market (Lebanese) 3171 S Grand Blvd, St. Louis, MO 63118
+
 ### Benton Park/Jefferson
 Residential, beautiful homes
 
@@ -173,6 +175,8 @@ Not fake hipster, real hipster…I’m talkin&#39; Barista-Tattoo- Artist-Musici
 * The Whiskey Room 2651 Cherokee St, St. Louis, MO 63118
 
 * Yaqui’s 2728 Cherokee St, St. Louis, MO 63118
+
+* Byrd & Barrel (Chicken) 3422 S Jefferson Ave, St. Louis, MO 63118
 
 ### The Hill
 Lots of small, authentic Italian restaurants
