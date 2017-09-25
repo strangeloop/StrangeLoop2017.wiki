@@ -55,6 +55,8 @@ These places are close and look like they have some reasonable vegan options:
 * [Perennial Artisan Ales](http://www.perennialbeer.com/) -  8125 MICHIGAN AVE - Craft brewery with light food options
 * [Alpha Brewing Company](http://www.alphabrewingcompany.com/) - A FEW BLOCKS AWAY: 1409 Washington Ave
 * [Side Project Brewing](http://www.thesideprojectcellar.com/) - Requires a drive out to Maplewood, but known as one of the best breweries in the country. (no food)
+* [Earthbound Beer](http://www.earthboundbeer.com/) - 2724 Cherokee Street - Specializing in weird beers. Just opened in a new larger space.
+
 
 ## Within a mile of the Union Station Hotel and Peabody Opera House
 
@@ -123,6 +125,8 @@ Feel/Aesthetic: The Hipster Neighborhood of STL
 
 * Sameem’s (Afghani Food) 4341 Manchester Ave, St. Louis, MO 63110
 
+* Confluence Kombucha (Vegan / Vegetarian) 4507 Manchester Ave St. Louis, MO 63110
+
 ### South Grand/Tower Grove
 
 Feel/Aesthetic: Hipsters with families, post grad millenials, ALL the ethnic food!
@@ -177,6 +181,7 @@ Not fake hipster, real hipster…I’m talkin&#39; Barista-Tattoo- Artist-Musici
 * Yaqui’s 2728 Cherokee St, St. Louis, MO 63118
 
 * Byrd & Barrel (Chicken) 3422 S Jefferson Ave, St. Louis, MO 63118
+* Vista Ramen 2609 Cherokee St, St. Louis, MO 63118
 
 ### The Hill
 Lots of small, authentic Italian restaurants
