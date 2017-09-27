@@ -21,6 +21,7 @@ Feel free to add your own suggestions!
 
 * [Rooster](http://roosterstl.com/) - 1104 Locust St. - holy crepes!
 * [Protzel's](http://www.protzelsdeli.com/) - 7608 Wydown - Make their own corned beef and pastrami
+* [Turn](http://davidkirklandcatering.com/turn/) - 3224 Locust Street - star breakfast chef
 
 ## Coffee
 
