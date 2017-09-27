@@ -11,7 +11,7 @@ Feel free to add your own suggestions!
 ## Lunch/dinner
 
 * [Bailey's Range](http://baileysrange.com) - 920 Olive St - upscale burgers, boozy milkshakes
-* [Eleven Eleven Mississippi](1111-m.com) - 1111 Mississippi
+* [Eleven Eleven Mississippi](https://1111-m.com/) - 1111 Mississippi
 * [Southern](http://www.stlsouthern.com/) - Hot fried chicken, can be _very_ hot. Also there is probably a line. [3108 Olive](https://www.google.com/maps/place/Southern/@38.6350323,-90.2241588,15z/data=!4m2!3m1!1s0x0:0x988c0c0102dc8356?sa=X&ved=0ahUKEwj97L60uv3OAhVD6x4KHSfVCG4Q_BIIgQEwCg) Right next to Pappy's.
 * [Square One Brewery & Distillery](http://squareonebrewery.com) - 1727 Park Ave - good brew-pub type food, great beer/spirits
 * [Sauce on the Side](http://eatcalzones.com/beerwine.html) - 411 N. 8th St. - Calzones
