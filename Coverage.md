@@ -10,4 +10,4 @@ Pictures:
 
 Blogs, articles, notes:
 
-*
+* Dave Hoover - [Strange Loop 2017](https://medium.com/@davehoover/strangeloop-2017-5d7734bd811a)
