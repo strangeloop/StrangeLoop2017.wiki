@@ -9,6 +9,7 @@ Blogs, articles, notes:
 
 * Dave Hoover - [Strange Loop 2017](https://medium.com/@davehoover/strangeloop-2017-5d7734bd811a)
 * Paul Miller (The Verge) - [Let's watch some Strange Loop talks and become smart people](https://www.theverge.com/2017/10/2/16404152/strange-loop-2017-programming-talks-youtube)
+* Pam Selle - [Strange Loop 2017 in Review – Day 1](https://thewebivore.com/strange-loop-2017-in-review-day-1/)
 
 Podcasts:
 
