@@ -4,6 +4,7 @@ Official:
 * [Strange Loop Videos](https://www.youtube.com/playlist?list=PLcGKfGEEONaDzd0Hkn2f1talsTu1HLDYu)
 * [Pictures](https://www.flickr.com/photos/strangeloop2017)
 * [Slides](https://github.com/strangeloop/StrangeLoop2017/tree/master/slides)
+* [Main theater music](https://open.spotify.com/user/puredanger/playlist/32m01FMYGGCtF6IzLgxkGv)
 
 Blogs, articles, notes:
 
