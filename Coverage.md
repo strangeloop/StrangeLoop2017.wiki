@@ -16,3 +16,4 @@ Blogs, articles, notes:
 Podcasts:
 
 * SudoScience - [Strangeloop, strangely reviewed, part 1](https://anchor.fm/sudo?at=887041)
+* CommEngReport - [with @lmdragun](https://www.youtube.com/watch?v=0HBn_sMZKis)
