@@ -12,6 +12,7 @@ Blogs, articles, notes:
 * Paul Miller (The Verge) - [Let's watch some Strange Loop talks and become smart people](https://www.theverge.com/2017/10/2/16404152/strange-loop-2017-programming-talks-youtube)
 * Pam Selle - [Strange Loop 2017 in Review – Day 1](https://thewebivore.com/strange-loop-2017-in-review-day-1/)
 * Dan Bentley - [Strange Loop Trip Report](https://medium.com/windmill-engineering/strange-loop-trip-report-96dbc1cb42e9)
+* Jacob Williams - [Strange Loop 2017](http://brokensandals.net/strange-loop-2017/)
 
 Podcasts:
 
