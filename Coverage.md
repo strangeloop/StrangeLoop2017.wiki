@@ -18,6 +18,7 @@ Blogs, articles, notes:
 * Dan Bentley - [Strange Loop Trip Report](https://medium.com/windmill-engineering/strange-loop-trip-report-96dbc1cb42e9)
 * Jacob Williams - [Strange Loop 2017](http://brokensandals.net/strange-loop-2017/)
 * Andrei Soare - [Strange Loop 2017 Conference Notes](https://medium.com/@andreisoare/strange-loop-2017-conference-notes-8b1fee6ad716)
+* Don Smith - [I Am A Strange Loop](https://earthlinginteractive.com/blog/item/i-am-a-strange-loop)
 
 Podcasts:
 
