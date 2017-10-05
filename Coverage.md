@@ -1,7 +1,9 @@
 Official:
 
 * [Sessions](https://thestrangeloop.com/2017/sessions.html)
-* [Strange Loop Videos](https://www.youtube.com/playlist?list=PLcGKfGEEONaDzd0Hkn2f1talsTu1HLDYu)
+* [Strange Loop Videos](https://www.youtube.com/playlist?list=PLcGKfGEEONaDzd0Hkn2f1talsTu1HLDYu) (+ [Lito Nicolai's](
+https://learnto.computer/talks/strangeloop-rewritinghistory
+))
 * [elm-conf Videos](https://www.youtube.com/playlist?list=PLglJM3BYAMPFTT61A0Axo_8n0s9n9CixA)
 * [Pictures](https://www.flickr.com/photos/strangeloop2017)
 * [Slides](https://github.com/strangeloop/StrangeLoop2017/tree/master/slides)
