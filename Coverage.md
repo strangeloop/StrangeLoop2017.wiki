@@ -19,6 +19,7 @@ Blogs, articles, notes:
 * Jacob Williams - [Strange Loop 2017](http://brokensandals.net/strange-loop-2017/)
 * Andrei Soare - [Strange Loop 2017 Conference Notes](https://medium.com/@andreisoare/strange-loop-2017-conference-notes-8b1fee6ad716)
 * Don Smith - [I Am A Strange Loop](https://earthlinginteractive.com/blog/item/i-am-a-strange-loop)
+* Drew Hoover - [Don't Go to a Software Conference for the Technical Stuff](https://spin.atomicobject.com/2017/10/05/software-conference-technical-stuff/?utm_source=github-strange-loop&utm_campaign=software-conference-technical-stuff)
 
 Podcasts:
 
