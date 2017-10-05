@@ -7,6 +7,7 @@ https://learnto.computer/talks/strangeloop-rewritinghistory
 * [elm-conf Videos](https://www.youtube.com/playlist?list=PLglJM3BYAMPFTT61A0Axo_8n0s9n9CixA)
 * [Pictures](https://www.flickr.com/photos/strangeloop2017)
 * [Slides](https://github.com/strangeloop/StrangeLoop2017/tree/master/slides)
+* [Transcripts](https://github.com/strangeloop/StrangeLoop2017/tree/master/transcripts)
 * [Main theater music](https://open.spotify.com/user/puredanger/playlist/32m01FMYGGCtF6IzLgxkGv)
 
 Blogs, articles, notes:
