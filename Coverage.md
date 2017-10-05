@@ -14,6 +14,7 @@ Blogs, articles, notes:
 * Pam Selle - [Strange Loop 2017 in Review – Day 1](https://thewebivore.com/strange-loop-2017-in-review-day-1/)
 * Dan Bentley - [Strange Loop Trip Report](https://medium.com/windmill-engineering/strange-loop-trip-report-96dbc1cb42e9)
 * Jacob Williams - [Strange Loop 2017](http://brokensandals.net/strange-loop-2017/)
+* Andrei Soare - [Strange Loop 2017 Conference Notes](https://medium.com/@andreisoare/strange-loop-2017-conference-notes-8b1fee6ad716)
 
 Podcasts:
 
