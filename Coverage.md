@@ -27,3 +27,4 @@ Podcasts:
 
 * SudoScience - [Strangeloop, strangely reviewed, part 1](https://anchor.fm/sudo?at=887041)
 * CommEngReport - [with @lmdragun](https://www.youtube.com/watch?v=0HBn_sMZKis)
+* InfoQ - [Charity Majors on Honeycomb.io, the Social Side of Debugging and Testing in Production](https://www.infoq.com/podcasts/charity-majors-debugging-production)
