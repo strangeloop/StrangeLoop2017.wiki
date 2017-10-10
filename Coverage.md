@@ -16,6 +16,7 @@ Blogs, articles, notes:
 * Michael Byrne (Motherboard) - [How to Harness Data Science for Experimental Creative Writing](https://motherboard.vice.com/en_us/article/wjxbqw/how-to-harness-data-science-for-experimental-creative-writing)
 * Dave Hoover - [Strange Loop 2017](https://medium.com/@davehoover/strangeloop-2017-5d7734bd811a)
 * Pam Selle - [Strange Loop 2017 in Review – Day 1](https://thewebivore.com/strange-loop-2017-in-review-day-1/)
+* Pam Selle - [Strange Loop 2017 in Review - Day 2](https://thewebivore.com/strange-loop-2017-review-day-2/)
 * Dan Bentley - [Strange Loop Trip Report](https://medium.com/windmill-engineering/strange-loop-trip-report-96dbc1cb42e9)
 * Jacob Williams - [Strange Loop 2017](http://brokensandals.net/strange-loop-2017/)
 * Andrei Soare - [Strange Loop 2017 Conference Notes](https://medium.com/@andreisoare/strange-loop-2017-conference-notes-8b1fee6ad716)
