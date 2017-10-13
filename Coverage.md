@@ -24,6 +24,7 @@ Blogs, articles, notes:
 * Drew Hoover - [Don't Go to a Software Conference for the Technical Stuff](https://spin.atomicobject.com/2017/10/05/software-conference-technical-stuff/?utm_source=github-strange-loop&utm_campaign=software-conference-technical-stuff)
 * [Spantree Selects: Strange Loop 2017](https://spantree.net/blog/2017/10/05/spantree-selects-strange-loop-2017.html)
 * Adam Keys - [Strange Loop 2017](https://therealadam.com/2017/10/09/strange-loop-2017-in-summary/)
+* Chris Koerner - [Notes from Strange Loop 2017](https://www.mediawiki.org/wiki/User:CKoerner_(WMF)/Notes_from_Strange_Loop_2017)
 
 Podcasts:
 
