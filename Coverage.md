@@ -32,3 +32,4 @@ Podcasts:
 * CommEngReport - [with @lmdragun](https://www.youtube.com/watch?v=0HBn_sMZKis)
 * InfoQ - [Charity Majors on Honeycomb.io, the Social Side of Debugging and Testing in Production](https://www.infoq.com/podcasts/charity-majors-debugging-production)
 * InfoQ - [Incident Response across Non-Software Industries with Emil Stolarsky](https://www.infoq.com/podcasts/emil-stolarsky)
+* Fatal Error - [Strange Loop](https://fatalerror.fm/episodes/2017/10/23/47-strange-loop)
