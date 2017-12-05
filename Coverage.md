@@ -25,6 +25,7 @@ Blogs, articles, notes:
 * [Spantree Selects: Strange Loop 2017](https://spantree.net/blog/2017/10/05/spantree-selects-strange-loop-2017.html)
 * Adam Keys - [Strange Loop 2017](https://therealadam.com/2017/10/09/strange-loop-2017-in-summary/)
 * Chris Koerner - [Notes from Strange Loop 2017](https://www.mediawiki.org/wiki/User:CKoerner_(WMF)/Notes_from_Strange_Loop_2017)
+* Sarah Gray - [A quick recap of Strange Loop 2017](https://www.promptworks.com/blog/strange-loop-2017)
 
 Podcasts:
 
